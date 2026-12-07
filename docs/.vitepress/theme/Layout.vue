@@ -37,7 +37,7 @@ const linkedin = 'https://www.linkedin.com/in/justin-santiago-aa3231293/'
     </div>
   </header>
 
-  <main id="main-content" tabindex="-1">
+  <main id="main-content" tabindex="-1" :class="{ 'document-page': frontmatter.layout !== 'portfolio' }">
     <PortfolioHome v-if="frontmatter.layout === 'portfolio'" />
     <div v-else-if="page.isNotFound" class="shell document">
       <h1>Page not found</h1>

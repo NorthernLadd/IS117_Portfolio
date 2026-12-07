@@ -4,6 +4,7 @@ import { withBase } from 'vitepress'
 const projects = [
   {
     title: 'Olympus T-shirt',
+    tone: 'blue',
     status: 'Storefront prototype',
     description: 'A fictional storefront and live style guide for a white T-shirt.',
     contribution: 'I chose the modernist direction and used it across both pages.',
@@ -13,6 +14,7 @@ const projects = [
   },
   {
     title: 'Red Bull Events',
+    tone: 'violet',
     status: 'Group research proposal',
     description: 'A proposed event-discovery flow for spectators planning to attend in person.',
     contribution: 'I researched three event calendars and proposed a ticket or RSVP path.',
@@ -22,6 +24,7 @@ const projects = [
   },
   {
     title: 'Personal portfolio',
+    tone: 'teal',
     status: 'VitePress site',
     description: 'A project-first site for technical reviewers and internship hiring teams.',
     contribution: 'I planned the project order and used VitePress to present each contribution alongside its evidence.',
@@ -33,10 +36,12 @@ const projects = [
 </script>
 
 <template>
-  <section class="shell hero" aria-labelledby="portfolio-title">
-    <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Computer Science Portfolio</p>
-    <h1 id="portfolio-title">Justin Santiago<span>.</span></h1>
-    <p class="hero-description">I’m an NJIT computer science student seeking a front-end web development internship. I work across the stack with React, Flask, and SQL.</p>
+  <section class="hero" aria-labelledby="portfolio-title">
+    <div class="shell hero-inner">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Computer Science Portfolio</p>
+      <h1 id="portfolio-title">Justin Santiago<span>.</span></h1>
+      <p class="hero-description">I’m an NJIT computer science student seeking a front-end web development internship. I work across the stack with React, Flask, and SQL.</p>
+    </div>
   </section>
 
   <section id="selected-work" class="work-section" aria-labelledby="work-title">
@@ -47,7 +52,7 @@ const projects = [
       </div>
 
       <div class="project-grid">
-        <article v-for="project in projects" :key="project.path" class="project-card">
+        <article v-for="project in projects" :key="project.path" class="project-card" :data-tone="project.tone">
           <p class="project-type">{{ project.status }}</p>
           <h3>{{ project.title }}</h3>
           <p class="project-description">{{ project.description }}</p>
