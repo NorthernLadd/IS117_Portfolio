@@ -1,6 +1,5 @@
 <script setup>
 import { withBase } from 'vitepress'
-import CompilerPreview from './CompilerPreview.vue'
 
 const projects = [
   {
@@ -35,13 +34,24 @@ const projects = [
     <div class="hero-intro">
       <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Computer Science Portfolio</p>
       <h1 id="portfolio-title">Justin Santiago<span>.</span></h1>
-      <p class="hero-description">I’m a computer science student at NJIT. My projects span backend systems, programming languages, and Android apps.</p>
+      <p class="hero-description">I build web backends and Android apps, and explore how programming languages work.</p>
       <div class="hero-actions">
         <a class="button button-primary" href="#selected-work">Explore my work <span aria-hidden="true">↓</span></a>
         <a class="button button-secondary" href="https://github.com/NorthernLadd">View GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <CompilerPreview />
+    <aside class="profile-panel" aria-labelledby="profile-school">
+      <div class="profile-education">
+        <p class="profile-label">Education</p>
+        <h2 id="profile-school">New Jersey Institute of Technology</h2>
+        <p class="profile-degree">Bachelor’s in Computer Science</p>
+        <p class="profile-date">Expected December 2026</p>
+      </div>
+      <div class="profile-footer">
+        <a class="text-link" :href="withBase('/skills.html')">Technical skills <span aria-hidden="true">→</span></a>
+        <span class="profile-tools">Python · SQL · Kotlin</span>
+      </div>
+    </aside>
   </section>
 
   <section id="selected-work" class="work-section" aria-labelledby="work-title">

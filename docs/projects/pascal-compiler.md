@@ -11,5 +11,3 @@ A small programming language implementation that takes source text through lexin
 3. **Interpreter.** Executes the program, including evaluating conditions and choosing which branch to run.
 
 The three stages gave each part of the implementation a specific job. A syntax problem could be identified during parsing, before interpretation began.
-
-[Explore the compiler walkthrough on the homepage.](../index.md#compiler-title) The walkthrough uses an illustrative Pascal-like example.
