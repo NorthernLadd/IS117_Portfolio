@@ -12,6 +12,7 @@ const links = [
 const isProject = computed(() => page.value.relativePath.startsWith('projects/'))
 const isCaseStudy = computed(() => isProject.value && page.value.relativePath !== 'projects/index.md')
 const github = 'https://github.com/NorthernLadd'
+const linkedin = 'https://www.linkedin.com/in/justin-santiago-aa3231293/'
 </script>
 
 <template>
@@ -30,7 +31,8 @@ const github = 'https://github.com/NorthernLadd'
           :class="{ active: page.relativePath === link.file || (isProject && link.path === '/projects/') }"
           :aria-current="page.relativePath === link.file ? 'page' : undefined"
         >{{ link.label }}</a>
-        <a class="nav-github" :href="github">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="nav-resume" :href="withBase('/justin-santiago-resume.pdf')" aria-label="Résumé (PDF)">Résumé <span aria-hidden="true">↗</span></a>
+        <a :href="withBase('/about.html#contact')">Contact</a>
       </nav>
     </div>
   </header>
@@ -57,7 +59,7 @@ const github = 'https://github.com/NorthernLadd'
       </div>
       <nav aria-label="Contact links">
         <a :href="github">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://www.linkedin.com/in/justin-santiago-aa3231293/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a :href="linkedin">LinkedIn <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </footer>
