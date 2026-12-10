@@ -13,14 +13,14 @@ const projects = [
     evidence: 'https://github.com/NorthernLadd/Is117_White_Tshirt/commit/77c045301a05c98690a310c9935a256bca83959c'
   },
   {
-    title: 'Red Bull Events',
+    title: 'FUEL',
     tone: 'berry',
-    status: 'Group research proposal',
-    description: 'An event-discovery proposal for spectators.',
-    contribution: 'I compared three calendars and proposed a ticket or RSVP path.',
-    path: '/projects/red-bull-events.html',
-    evidenceLabel: 'Research brief',
-    evidence: 'https://github.com/NorthernLadd/Is117_Group_Business/blob/main/red-bull-events.md#1-research'
+    status: 'Group website',
+    description: 'A mock energy drink website built with VitePress.',
+    contribution: 'I worked with Dominique Logan on the IS117 group project.',
+    path: '/projects/fuel.html',
+    evidenceLabel: 'FUEL repository',
+    evidence: 'https://github.com/NorthernLadd/Is117_Group_Business'
   },
   {
     title: 'Personal portfolio',

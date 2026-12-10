@@ -5,7 +5,7 @@ Front-end and software projects from my computer science coursework.
 ## Featured case studies
 
 - [Olympus T-shirt](./olympus.md) · Storefront design and shared front-end styles.
-- [Red Bull Events](./red-bull-events.md) · Group research and a proposed spectator workflow.
+- [FUEL](./fuel.md) · A mock energy drink website built with VitePress.
 - [Personal portfolio](./portfolio.md) · A project-first site built with VitePress.
 
 ## More computer science projects
